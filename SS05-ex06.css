@@ -1,0 +1,15 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.imagine-container{
+   position: relative;
+   display: inline-block;
+}
+.imagine-text{
+   position: absolute;
+   top: 80%;
+   right: 85%;
+   color: rgb(200, 93, 26);
+}

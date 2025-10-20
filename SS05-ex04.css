@@ -1,0 +1,16 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+    width: 200px;
+    height: 200px;
+    background-color: lightblue;
+    border: 5px solid navy;
+    box-shadow: 10px 10px 5px grey;
+    margin: 50px auto;
+}
+div:hover{
+ rotate: 40deg;
+}

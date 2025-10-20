@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.fadein{
+    width: 100px;
+    height: 80px;
+    background-color: lightblue;
+    border: 10px solid navy;
+    padding: 25px 20px;
+    margin: 50px auto;}
+.fadein:hover{
+    animation: fadeInAnimation 2s forwards;
+background-color: yellowgreen;}
+
+.grow{
+   width: 100px;
+    height: 80px;
+    background-color: lightcoral;
+    border: 10px solid maroon;
+    padding: 25px 20px;
+    margin: 50px auto;}
+.grow:hover{
+    transform: scale(2);}
+
+.rotate{width: 100px;
+    height: 80px;
+    background-color: rgb(198, 139, 21);
+    border: 10px solid rgb(155, 23, 45);
+    padding: 25px 20px;
+    margin: 50px auto;}
+.rotate:hover{
+    rotate: -40deg;}
+
+.StC{width: 200px;
+    height: 120px;
+    background-color: rgb(22, 184, 133);
+    border: 10px solid rgb(168, 161, 22);
+    padding: 25px 20px;
+    margin: 50px auto;} 
+.StC:hover{
+    border-radius: 50%; 
+    transition: 2s;}
+
+.IB{
+    width: 200px;
+    height: 80px;
+    background-color: rgb(50, 164, 198);
+    border: 10px solid rgb(212, 41, 175);
+    padding: 25px 20px;
+    margin: 50px auto;}
+.IB:hover{
+    border-style: inset;
+    transition: 1s;
+    border-color: aquamarine;}

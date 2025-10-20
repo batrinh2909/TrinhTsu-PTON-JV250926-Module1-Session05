@@ -1,0 +1,19 @@
+*{ 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+button{
+border-top: 3px solid blue;
+border-left: 6px dotted dodgerblue;
+border-right: 6px groove rgb(47, 208, 176);
+border-bottom: 3px double rgb(50, 116, 55);
+background-color: lightslategray;
+}
+button:hover{
+    background-color: lightcoral;
+    cursor: pointer;
+}
+
+  
+    
